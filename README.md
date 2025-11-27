@@ -1,10 +1,10 @@
 **Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning**
 
-===========================================================================================================
+===========================================================================
 
 This repository contains the official code for the paper:Haoyang Cheng, Haitao Wen, Xiaoliang Zhang, Heqian Qiu, Lanxiao Wang, Hongliang Li. Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised LearningC. In Proceedings of 2023 IEEE/CVF IEEE International Conference on Computer Vision (ICCV)
 
-===========================================================================================================
+===========================================================================
 
 Setup EnvironmentTo set up the environment, use the  conda  environment based on the  requirements.txt  file.
   1. Install  conda  if you haven't already.
@@ -13,13 +13,14 @@ Setup EnvironmentTo set up the environment, use the  conda  environment based on
 **conda create --name myenv --file requirements.txt**
 **conda activate myenv**
 
-===========================================================================================================    
+===========================================================================
+
 To run the training script, execute the following command:
 
 **bash train.sh**
 The best model is open-sourced at the following link: https://pan.quark.cn/s/cca5a14732fc  [passwd: Qzgs]
 
-===========================================================================================================    
+=========================================================================== 
 
 **Citation**
 If you use this code, please cite the following paper
