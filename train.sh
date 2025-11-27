@@ -1,0 +1,1 @@
+python main_pretrain.py -a resnet18 --ssl-model SimSiam --cl-model CCASR --data-name seq-cifar10 -b 128 --gpu 1 --optimizer=sgd --lr=0.03 --weight-decay=0.0005 --epochs=200 --warmup-epochs=0 --weight-dir='./weights'
